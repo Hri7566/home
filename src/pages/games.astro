@@ -1,0 +1,35 @@
+---
+import Front from "~/layouts/FrontView.astro";
+import PageBreak from "~/components/PageBreak.astro";
+import { Image } from "astro:assets";
+import Game from "~/components/Game.astro";
+---
+
+<Front title="games">
+    <div class="text-lg my-3 text-gray-50 mx-3">
+        <PageBreak>games</PageBreak>
+        <div
+            id="games"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+            <Game
+                title="Untitled Frog Game"
+                url="http://fs.hri7566.info/frog-builds/alpha.2.zip"
+            >
+                A game about a frog that wants to find Santa on the Moon. My
+                brother calls it "Bennett Froggy", to give you an idea of what
+                it's like. Currently in development.
+            </Game>
+            <Game title="Wilson's Law">
+                My magnum opus action RPG. Secretly in development since 2021.
+            </Game>
+            <Game
+                title="Ceasario Desistario"
+                url="https://www.youtube.com/watch?v=IG2LB77OUmM"
+            >
+                A platformer with a custom component-based ability system.
+                Development paused, but the soundtrack lives on.
+            </Game>
+        </div>
+    </div>
+</Front>

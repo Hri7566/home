@@ -4,12 +4,10 @@
     --accent: 136, 58, 234;
     --accent-light: 224, 204, 250;
     --accent-dark: 49, 10, 101;
-    --accent-gradient: linear-gradient(
-        45deg,
-        rgb(var(--accent)),
-        rgb(var(--accent-light)) 30%,
-        white 60%
-    );
+    --accent-gradient: linear-gradient(45deg,
+            rgb(var(--accent)),
+            rgb(var(--accent-light)) 30%,
+            white 60%);
 }
 
 html {
@@ -26,4 +24,15 @@ code {
 
 a {
     @apply text-sky-600 transition-colors duration-300 ease-in-out hover:text-sky-400 hover:underline;
+}
+
+:root {
+    background-image: url(brick_top.png), url(brick_dark.png);
+    background-repeat: repeat-x, repeat;
+    background-position: top left, left 512px;
+}
+
+#main-header {
+    background-image: url(checker_glitter.png);
+    background-position: top left, left 512px;
 }
